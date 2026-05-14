@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node
+frontend/node_modules/
+
+# Data
+backend/expenses.json
+backend/test_receipt.png
+backend/gen.py
+
+# OS
+.DS_Store
